@@ -6,3 +6,5 @@ __pycache__/
 backups/
 .venv/
 keys_seen.txt
+
+result*.txt
